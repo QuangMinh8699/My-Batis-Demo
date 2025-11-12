@@ -1,0 +1,20 @@
+server:
+  port: 1111
+
+spring:
+  application:
+    name: my-batis-demo
+  datasource:
+    url: jdbc:h2:mem:my-batis-demo
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  h2:
+    console:
+      enabled: true
+  mybatis:
+    type-aliases-package: com.example.demo.entity
+    mapper-locations: classpath:mapper/*.xml
+  sql:
+    init:
+      mode: always
